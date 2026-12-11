@@ -17,5 +17,5 @@ jobs:
         working-directory: StretchClock
       - uses: actions/upload-artifact@v4
         with:
-          name: W1rxMod-apk
-          path: W1rxMod/app/build/outputs/apk/debug/app-debug.apk
+          name: StretchClock-apk
+          path: StretchClock/app/build/outputs/apk/debug/app-debug.apk
